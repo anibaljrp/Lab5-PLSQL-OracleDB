@@ -1,0 +1,15 @@
+# Editor and system files
+.DS_Store
+Thumbs.db
+
+# SQL*Plus files
+*.log
+*.trc
+
+# Backup files
+*.bak
+*~
+
+# Output files
+*.out
+*.lst
